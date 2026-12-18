@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Antihypertensives: PharmD Memory Map</title>
+<meta name="claude:search" content="Interactive PharmD study page on antihypertensive drugs. Tap a branch of the mind map to see drug classes, tap first-line cards to reveal mnemonics and adverse effects, then run a 12-question recall drill. Resembles a pharmacology flashcard deck or revision chart.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxZDdhNGEiLz48bGluZSB4MT0iMzIiIHkxPSI5IiB4Mj0iMzIiIHkyPSI1NiIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMiA1MkMxNCA0NyAxNiA0MCAzMiAzNkM0OCAzMiA0OCAyNSAzMiAyMUMyMiAxOC41IDI0IDEzLjUgMzIgMTMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2M4ZjVkYyIgc3Ryb2tlLXdpZHRoPSI0LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjMyIiBjeT0iMTIiIHI9IjMuNiIgZmlsbD0iI2M4ZjVkYyIvPjwvc3ZnPg==">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f3f6f8;--surface:#fff;--ink:#14232e;--mute:#4d6070;--line:#cfd9e0;--accent:#0b5c7a;
+--kid:#c2570c;--raas:#1f5fbf;--ves:#1d7a4a;--hrt:#b32538;--brn:#6b3fa0;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1a22;--surface:#18262f;--ink:#e6eef3;--mute:#9fb2c0;--line:#2c3f4b;--accent:#5cc0e0;
+--kid:#f29a55;--raas:#7aa8f2;--ves:#5fcf90;--hrt:#f27d8d;--brn:#b996e8;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1a22;--surface:#18262f;--ink:#e6eef3;--mute:#9fb2c0;--line:#2c3f4b;--accent:#5cc0e0;--kid:#f29a55;--raas:#7aa8f2;--ves:#5fcf90;--hrt:#f27d8d;--brn:#b996e8;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:1.7rem;margin:0 0 4px;line-height:1.2}
+.sub{color:var(--mute);margin:0 0 18px}
+.eq{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin-bottom:18px}
+.eq b{font-size:1.15rem}
+nav{display:flex;gap:6px;margin-bottom:18px;border-bottom:2px solid var(--line)}
+nav button{flex:1;background:none;border:0;border-bottom:4px solid transparent;margin-bottom:-2px;padding:10px 4px;font:inherit;font-weight:700;color:var(--mute);cursor:pointer}
+nav button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.branches{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin-bottom:14px}
+.branch{border:2px solid var(--c);background:var(--surface);color:var(--ink);border-radius:8px;padding:10px;font:inherit;text-align:left;cursor:pointer}
+.branch small{display:block;color:var(--mute)}
+.branch[aria-pressed="true"]{background:var(--c);color:#fff}
+.branch[aria-pressed="true"] small{color:#fff}
+.cls{background:var(--surface);border:1px solid var(--line);border-left:8px solid var(--c);border-radius:6px;padding:12px 14px;margin-bottom:10px}
+.cls h3{margin:0 0 2px;font-size:1.05rem}
+.cls p{margin:3px 0}
+.k{color:var(--mute)}
+.banner{background:var(--accent);color:var(--bg);border-radius:8px;padding:12px 16px;margin-bottom:14px;font-weight:700}
+.banner span{font-weight:400;display:block}
+.card{width:100%;display:block;text-align:left;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-left:8px solid var(--c);border-radius:6px;padding:12px 14px;margin-bottom:10px;font:inherit;cursor:pointer}
+.card h3{margin:0 0 2px;font-size:1.05rem}
+.card .hid{display:none;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)}
+.card[aria-expanded="true"] .hid{display:block}
+.card .hint{color:var(--mute);font-size:.9rem}
+.card[aria-expanded="true"] .hint{display:none}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px 14px;margin:14px 0}
+.box h3{margin:0 0 6px;font-size:1.05rem}
+table{border-collapse:collapse;width:100%}
+td{border-top:1px solid var(--line);padding:6px 4px;vertical-align:top}
+td:first-child{font-weight:700;width:38%}
+.q{font-size:1.15rem;font-weight:700;margin:6px 0 12px}
+.opts{display:grid;gap:8px}
+.opt{background:var(--surface);color:var(--ink);border:2px solid var(--line);border-radius:8px;padding:12px;font:inherit;text-align:left;cursor:pointer}
+.opt.ok{border-color:var(--ves);background:var(--ves);color:#fff}
+.opt.no{border-color:var(--hrt);background:var(--hrt);color:#fff}
+.go{margin-top:14px;background:var(--accent);color:var(--bg);border:0;border-radius:8px;padding:10px 18px;font:inherit;font-weight:700;cursor:pointer}
+.fb{min-height:1.6em;margin-top:10px;font-weight:700}
+.wrap{overflow-x:auto}
+footer{color:var(--mute);font-size:.9rem;margin-top:26px}
+.brand{display:flex;gap:14px;align-items:center;margin-bottom:14px}.brand img{width:64px;height:64px;border-radius:50%;border:2px solid var(--line)}.brand b{display:block;font-size:1.15rem;line-height:1.2}.links{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 18px}.links a{color:var(--accent);font-weight:700;border:2px solid var(--accent);border-radius:8px;padding:6px 14px;text-decoration:none}.links a:hover{text-decoration:underline}.links a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+</style>
+</head>
+<body>
+<main>
+<div class="brand"><img src="data:image/jpeg;base64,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" alt="Med Mavericks logo: green scrubs with a stethoscope" width="64" height="64"><div><b>Med Mavericks</b><span class="k">Pharmacology study chart</span></div></div>
+<h1>Antihypertensives: PharmD memory map</h1>
+<p class="sub">Learn by site of action, memorise the first-line trio, then test yourself.</p>
+<p class="links"><a href="https://www.linkedin.com/in/muhammad-muneeb-kashif" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.youtube.com/@Med_Mavericks-Unveiled" target="_blank" rel="noopener noreferrer">YouTube: Med Mavericks</a></p>
+<div class="eq"><b>BP = Cardiac output × Peripheral resistance.</b> Every drug here lowers volume, heart output, vessel tone, RAAS drive or sympathetic drive.</div>
+<nav role="tablist">
+<button role="tab" aria-selected="true" data-t="map">1. Mind map</button>
+<button role="tab" aria-selected="false" data-t="first">2. First-line</button>
+<button role="tab" aria-selected="false" data-t="drill">3. Recall drill</button>
+</nav>
+
+<section id="map">
+<div class="branches" id="br"></div>
+<div id="brOut"></div>
+</section>
+
+<section id="first" hidden>
+<div class="banner">First-line: A – C – D<span>A = ACE inhibitor / ARB, C = Calcium channel blocker, D = thiazide-type Diuretic. B (beta-blocker) only with a compelling indication such as heart failure, post-MI or angina.</span></div>
+<p class="k">Tap a card, try to recall its adverse effects first, then reveal.</p>
+<div id="cards"></div>
+<div class="box"><h3>Compelling indications</h3><div class="wrap"><table>
+<tr><td>Heart failure</td><td>ACEi/ARB, beta-blocker, aldosterone antagonist</td></tr>
+<tr><td>Post-MI</td><td>Beta-blocker + ACEi</td></tr>
+<tr><td>CKD or diabetes with albuminuria</td><td>ACEi or ARB</td></tr>
+<tr><td>BPH</td><td>Alpha-1 blocker</td></tr>
+<tr><td>Resistant hypertension</td><td>Add spironolactone</td></tr></table></div></div>
+<div class="box"><h3>Pregnancy</h3>
+<p><b>Safe: “Hypertensive Moms Love Nifedipine”</b> = Hydralazine, Methyldopa, Labetalol, Nifedipine.</p>
+<p><b>Avoid:</b> ACE inhibitors, ARBs, aliskiren (fetal renal toxicity).</p></div>
+</section>
+
+<section id="drill" hidden>
+<p class="k" id="prog"></p>
+<div class="q" id="qq"></div>
+<div class="opts" id="oo"></div>
+<div class="fb" id="fb" aria-live="polite"></div>
+<button class="go" id="rt" hidden></button> <button class="go" id="nx" hidden>Next question</button>
+</section>
+
+<footer>Built from the 2025 AHA/ACC High Blood Pressure Guideline (first-line classes) plus standard pharmacology texts (Katzung, Goodman &amp; Gilman). Mnemonics are teaching aids, so verify details against your course material.</footer>
+</main>
+<script>
+var G=[
+{n:"Kidney",s:"Volume",c:"--kid",x:[
+{t:"Thiazide-type diuretics",d:"Hydrochlorothiazide, chlorthalidone, indapamide",m:"Block Na-Cl cotransporter (distal tubule)",a:"Low K, low Na, low Mg; high glucose, lipids, uric acid, calcium"},
+{t:"Loop diuretics",d:"Furosemide",m:"Block Na-K-2Cl (thick ascending limb)",a:"Hypokalemia, ototoxicity, calcium loss. Useful in CKD and heart failure"},
+{t:"Potassium-sparing diuretics",d:"Amiloride, triamterene",m:"Block ENaC (collecting duct)",a:"Hyperkalemia"}]},
+{n:"RAAS",s:"Hormones",c:"--raas",x:[
+{t:"ACE inhibitors (-pril)",d:"Lisinopril, enalapril, ramipril",m:"Block ACE, bradykinin rises",a:"Cough, angioedema, hyperkalemia, teratogenic"},
+{t:"ARBs (-sartan)",d:"Losartan, valsartan",m:"Block AT1 receptor",a:"Hyperkalemia, teratogenic. No cough"},
+{t:"Direct renin inhibitor",d:"Aliskiren",m:"Blocks renin",a:"Hyperkalemia, teratogenic"},
+{t:"Aldosterone antagonists",d:"Spironolactone, eplerenone",m:"Block mineralocorticoid receptor",a:"Hyperkalemia; spironolactone causes gynecomastia"}]},
+{n:"Vessels",s:"Resistance",c:"--ves",x:[
+{t:"Dihydropyridine CCBs (-dipine)",d:"Amlodipine, nifedipine, felodipine",m:"Block L-type Ca channels in vascular smooth muscle",a:"Ankle edema, flushing, reflex tachycardia"},
+{t:"Direct vasodilators",d:"Hydralazine, minoxidil",m:"Relax arteriolar smooth muscle",a:"Reflex tachycardia, fluid retention. Hydralazine: lupus-like. Minoxidil: hirsutism, pericardial effusion"}]},
+{n:"Heart",s:"Output",c:"--hrt",x:[
+{t:"Beta-blockers (-olol)",d:"Metoprolol, atenolol, carvedilol, labetalol, nebivolol",m:"Block beta receptors, lower rate and renin",a:"Bradycardia, bronchospasm, masked hypoglycemia. Never stop abruptly"},
+{t:"Non-dihydropyridine CCBs",d:"Verapamil, diltiazem",m:"Block L-type Ca channels in heart",a:"Bradycardia, AV block; verapamil causes constipation"}]},
+{n:"Brain and nerves",s:"Sympathetic",c:"--brn",x:[
+{t:"Alpha-1 blockers (-osin)",d:"Prazosin, doxazosin, terazosin",m:"Block vascular alpha-1",a:"First-dose syncope (take at bedtime). Helpful in BPH"},
+{t:"Central alpha-2 agonists",d:"Clonidine, methyldopa",m:"Lower central sympathetic outflow",a:"Sedation, dry mouth; clonidine gives rebound hypertension if stopped. Methyldopa is used in pregnancy"}]}];
+var F=[
+{t:"D: Thiazide-type diuretics",c:"--kid",m:"Block Na-Cl cotransporter (distal tubule). Chlorthalidone, indapamide, hydrochlorothiazide.",r:"Mnemonic “HyperGLUC”: Hyperglycemia, Lipids up, Uric acid up, Calcium up. Plus 3 lows: K, Na, Mg."},
+{t:"A: ACE inhibitors",c:"--raas",m:"Block ACE, so angiotensin II falls and bradykinin rises.",r:"Mnemonic “CAPTOPRIL”: Cough, Angioedema, Potassium high, Taste change, Orthostatic hypotension, Pregnancy contraindicated, Rash, Increased renin, Lowers angiotensin II."},
+{t:"A: ARBs",c:"--raas",m:"Block the AT1 receptor.",r:"Same as ACE inhibitors but no cough (no bradykinin buildup). Still avoid in pregnancy; watch potassium and creatinine."},
+{t:"C: Calcium channel blockers",c:"--ves",m:"Block L-type calcium channels.",r:"-dipine = Dilates vessels: edema, flushing, reflex tachycardia. Verapamil = constipation. Verapamil and diltiazem: bradycardia, AV block."}];
+var A=["ACE inhibitor","ARB","Thiazide diuretic","Dihydropyridine CCB","Non-DHP CCB","Beta-blocker","Alpha-1 blocker","Central α2 agonist","Direct vasodilator","Aldosterone antagonist"];
+var Q=[["Dry cough and angioedema from bradykinin buildup","ACE inhibitor"],["Hyperuricemia, hypokalemia and hypercalcemia","Thiazide diuretic"],["Ankle edema, flushing and reflex tachycardia","Dihydropyridine CCB"],["Constipation and AV block","Non-DHP CCB"],["Works like an ACE inhibitor but causes no cough","ARB"],["First-dose syncope; also helps BPH","Alpha-1 blocker"],["Rebound hypertension when stopped abruptly","Central α2 agonist"],["Drug-induced lupus plus reflex tachycardia (hydralazine)","Direct vasodilator"],["Hirsutism and pericardial effusion (minoxidil)","Direct vasodilator"],["Gynecomastia and hyperkalemia; added in resistant hypertension","Aldosterone antagonist"],["Bradycardia, bronchospasm and masked hypoglycemia","Beta-blocker"],["Methyldopa is the classic example used in pregnancy","Central α2 agonist"]];
+function $(i){return document.getElementById(i)}
+function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+document.querySelectorAll("nav button").forEach(function(b){b.onclick=function(){
+document.querySelectorAll("nav button").forEach(function(x){x.setAttribute("aria-selected",x===b)});
+["map","first","drill"].forEach(function(s){$(s).hidden=(s!==b.dataset.t)})}});
+function showBranch(i){
+document.querySelectorAll(".branch").forEach(function(b,k){b.setAttribute("aria-pressed",k===i)});
+var g=G[i];$("brOut").innerHTML=g.x.map(function(o){return '<div class="cls" style="--c:var('+g.c+')"><h3>'+o.t+'</h3><p><b>Drugs:</b> '+o.d+'</p><p><b>Action:</b> '+o.m+'</p><p><b>Watch:</b> '+o.a+'</p></div>'}).join("")}
+$("br").innerHTML=G.map(function(g,i){return '<button class="branch" style="--c:var('+g.c+')" aria-pressed="false" data-i="'+i+'"><b>'+g.n+'</b><small>'+g.s+'</small></button>'}).join("");
+document.querySelectorAll(".branch").forEach(function(b){b.onclick=function(){showBranch(+b.dataset.i)}});
+showBranch(0);
+$("cards").innerHTML=F.map(function(f){return '<button class="card" style="--c:var('+f.c+')" aria-expanded="false"><h3>'+f.t+'</h3><span class="hint">Tap to reveal</span><div class="hid"><p>'+f.m+'</p><p><b>'+f.r+'</b></p></div></button>'}).join("");
+document.querySelectorAll(".card").forEach(function(c){c.onclick=function(){c.setAttribute("aria-expanded",c.getAttribute("aria-expanded")!=="true")}});
+var order,pos,score,done,missed,retry;
+function start(l,r){retry=!!r;order=sh(l||Q);pos=0;score=0;missed=[];ask()}
+function ask(){
+if(pos>=order.length){$("prog").textContent=retry?"Retry round finished":"Finished";$("qq").textContent="Score: "+score+" of "+order.length;$("oo").innerHTML="";var m=missed.slice();$("fb").textContent=m.length?"Missed "+m.length+". Retry just those until you clear them.":(retry?"All missed questions cleared.":"Perfect run.");$("rt").hidden=!m.length;$("rt").textContent="Retry "+m.length+" missed";$("rt").onclick=function(){start(m,true)};$("nx").textContent="Restart full drill";$("nx").hidden=false;pos=order.length+1;return}
+done=false;var q=order[pos];$("prog").textContent=(retry?"Retry round · ":"")+"Question "+(pos+1)+" of "+order.length+" · Score "+score;$("qq").textContent=q[0];$("fb").textContent="";$("nx").hidden=true;$("rt").hidden=true;
+var opts=sh([q[1]].concat(sh(A.filter(function(a){return a!==q[1]})).slice(0,3)));
+$("oo").innerHTML=opts.map(function(o){return '<button class="opt">'+o+'</button>'}).join("");
+document.querySelectorAll(".opt").forEach(function(b){b.onclick=function(){if(done)return;done=true;
+var right=b.textContent===q[1];if(right)score++;else missed.push(q);
+document.querySelectorAll(".opt").forEach(function(x){if(x.textContent===q[1])x.classList.add("ok");else if(x===b)x.classList.add("no")});
+$("fb").textContent=right?"Correct.":"Not quite. Answer: "+q[1]+".";$("nx").textContent="Next question";$("nx").hidden=false}})}
+$("nx").onclick=function(){if(pos>order.length){start()}else{pos++;ask()}};
+start();
+</script>
+</body>
+</html>
